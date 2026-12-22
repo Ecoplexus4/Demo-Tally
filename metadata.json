@@ -1,0 +1,6 @@
+{
+  "name": "DemoTally",
+  "description": "Fast, clean demographic tally counter for Male and Female age brackets (0-4 to 65+) with manual adjust, population pyramid breakdown, and adjustment history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
